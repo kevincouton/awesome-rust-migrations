@@ -4,6 +4,8 @@
 
 Rewriting C, C++, and other legacy code in Rust is now a serious, funded, engineering discipline: Google is rewriting dependencies with AI assistance, CISA and the NSA tell vendors to publish memory-safe roadmaps, and DARPA is paying to translate all of C. This list tracks the evidence, the rewrites, the tools, and the research.
 
+**Browse with search and filters: [kevincouton.github.io/awesome-rust-migrations](https://kevincouton.github.io/awesome-rust-migrations/)**
+
 ## Contents
 
 - [The Evidence](#the-evidence)
