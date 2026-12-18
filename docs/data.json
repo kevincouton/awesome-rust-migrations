@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 137,
+ "count": 138,
  "entries": [
   {
    "name": "Scaling Memory Safety: AI-Assisted Rewrites of C/C++ Dependencies to Rust",
@@ -126,6 +126,15 @@
    "section": "The Evidence",
    "subsection": null,
    "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "DRM maintainer signals Rust-only future for new drivers",
+   "url": "https://lwn.net/Articles/1055590/",
+   "desc": "Dave Airlie's announcement at the 2025 Maintainers Summit, reported alongside the Tyr Rust GPU driver roadmap: the DRM graphics subsystem is \"about a year away\" from disallowing new drivers written in C, with a plan to \"require Rust and prohibit the use of C for new controllers\" - a policy signal that would make graphics the first kernel subsystem to mandate Rust for new code.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
    "evidence": []
   },
   {
@@ -618,7 +627,7 @@
   {
    "name": "Ubuntu 26.04 LTS memory-safe defaults",
    "url": "https://canonical.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon",
-   "desc": "First Ubuntu LTS shipping Rust reimplementations as defaults: uutils coreutils (full replacement, including the last GNU holdouts cp, mv, and rm), sudo-rs as the default privilege tool, and new kernel drivers and subsystems in Rust; the coreutils cutover was gated on two commissioned Zellic audit rounds that raised 113 issues, 44 of them assigned CVEs.",
+   "desc": "First Ubuntu LTS shipping Rust reimplementations as defaults: uutils coreutils, sudo-rs as the default privilege tool, and new kernel drivers and subsystems in Rust; the coreutils cutover was gated on two commissioned Zellic audit rounds that raised 113 issues, 44 of them assigned CVEs. The last GNU holdouts cp, mv, and rm initially stayed behind over open TOCTOU issues ([Ubuntu's own update](https://discourse.ubuntu.com/t/an-update-on-rust-coreutils/)); Ubuntu 26.10 (October 2026) then completed the transition, leaving the default core utilities 100% Rust ([Canonical's release](https://canonical.com/blog/canonical-releases-ubuntu-26-10-stonking-stingray)), and Canonical is now funding ntpd-rs toward becoming the next memory-safe default ([26.10 security notes](https://ubuntu.com/blog/ubuntu-26-10-security)).",
    "section": "Production Adoptions at Scale",
    "subsection": null,
    "status": "shipped",
