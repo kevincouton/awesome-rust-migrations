@@ -436,11 +436,13 @@
   {
    "name": "Android Binder C driver removal",
    "url": "https://lwn.net/Articles/1102982/",
-   "desc": "The C implementation of Android's Binder IPC driver was deleted from the kernel, announced at Kangrejos 2026 after five years replacing it with Alice Ryhl's Rust implementation; Greg Kroah-Hartman notes slow vendor kernel updates mean the field verdict will take months or years.",
+   "desc": "The C implementation of Android's Binder IPC driver was deleted from the kernel in the 7.4 merge window, announced at Kangrejos 2026 after five years replacing it with Alice Ryhl's Rust implementation; Google's red team deemed Binder the most vulnerability-dense component in Android and the C version kept producing new vulnerabilities with every new feature, while the port serves 3+ billion devices at hundreds of billions of transactions per second, and Ryhl's tail-latency work (a 20 ms priority-inversion mutex hold against a 16 ms frame budget, fixed with a spinlock against \"eighteen years of accumulated quirks\") left the Rust version faster than the C it replaced; Greg Kroah-Hartman: \"Just delete it. I take patches for subsystems that have been deleted. It's fine.\" \u2014 while noting slow vendor kernel updates mean the field verdict will take months or years.",
    "section": "Production Adoptions at Scale",
    "subsection": null,
    "status": "shipped",
-   "evidence": []
+   "evidence": [
+    "benchmarks"
+   ]
   },
   {
    "name": "Proton mobile apps Rust core",
