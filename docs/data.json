@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 136,
+ "count": 137,
  "entries": [
   {
    "name": "Scaling Memory Safety: AI-Assisted Rewrites of C/C++ Dependencies to Rust",
@@ -914,6 +914,19 @@
    "status": "shipped",
    "evidence": [
     "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "Rust Anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "desc": "Open-source record-and-replay verification harness and MCP server for incremental Rust ports across 12 languages: it captures production inputs, outputs, and side effects, scaffolds FFI bindings (napi-rs, PyO3), and gates every ported unit on 100% behavioral parity \u2014 stdout, stderr, exit codes, and error types \u2014 alongside `cargo fmt`/`clippy`/`test` and anti-cheating scans that reject unverified `unsafe`, stubs, or hardcoded recorded answers. Documented runs include Prettier byte-for-byte on 17,224 of 17,224 recorded cases (CLI 3.63 s -> 0.20 s), json-server passing all 514 recorded HTTP cases at 115,000 vs 19,700 requests per second, and FFmpeg's libavutil matching 225,980 of 226,447 recorded C calls (467 skipped for undefined behavior), with candid regressions where single-call FFI crossings run slower (Maskito phone patterns at 0.52x); [InfoQ's write-up](https://www.infoq.com/news/2026/12/automated-rust-transcoding) rounds up the community debate on agent-driven migration trade-offs.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests",
+    "fuzzing/differential",
+    "byte-exact"
    ]
   },
   {
