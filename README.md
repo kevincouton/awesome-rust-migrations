@@ -163,6 +163,7 @@ Translators, migration platforms, and the FFI/interop machinery that makes incre
 - [CO3: Toward the Optimal FFI](https://mversic.github.io/co3/) - Design exploration of a bidirectional Rust/C FFI model: pure-Rust declarations for imports and exports of functions, statics, methods, and opaque types, with ownership transfer across the boundary and static monomorphization or runtime tag dispatch where C has no generics.
 - [neon](https://github.com/neon-bindings/neon) - Safe Rust to Node.js bindings, the standard way to put a Rust core behind Electron desktop apps.
 - [wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen) - Rust to WebAssembly bindings, used to ship shared Rust cores into web apps and browser extensions such as Proton Pass.
+- [MorphProof](https://github.com/nazeeh111/MorphProof) - Compares Python code with its Rust transformation using tests and minimized counterexamples.
 
 ## Research
 
