@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: Awesome Rust Migrations
+message: >-
+  If you reference this list in research, articles, or tooling, please cite it
+  using these metadata.
+type: dataset
+authors:
+  - family-names: Couton
+    given-names: Kevin
+url: https://github.com/kevincouton/awesome-rust-migrations
+repository-code: https://github.com/kevincouton/awesome-rust-migrations
+abstract: >-
+  A curated, evidence-based list tracking substantial rewrites and migrations
+  of established codebases to Rust — production adoptions, AI-assisted
+  rewrites, C2Rust case studies, language toolchain rewrites, interop
+  tooling, and the memory-safety evidence behind the migration movement.
+keywords:
+  - rust
+  - code migration
+  - memory safety
+  - awesome-list
+  - ai-assisted rewrites
+license: CC0-1.0

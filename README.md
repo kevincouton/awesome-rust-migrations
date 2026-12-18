@@ -16,6 +16,7 @@ Rewriting C, C++, and other legacy code in Rust is now a serious, funded, engine
 - [Guides, Articles, and Talks](#guides-articles-and-talks)
 - [Choosing Crates](#choosing-crates)
 - [Adjacent Lists](#adjacent-lists)
+- [FAQ](#faq)
 
 ## The Evidence
 
@@ -214,6 +215,25 @@ A migration is not finished when the code compiles — the next question is whic
 - [Awesome AI Rust Rewrites](https://github.com/malisper/awesome-ai-rust-rewrites) - The AI-assisted-rewrite-focused ancestor of this list.
 - [Awesome Alternatives in Rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust) - Reimplementations and alternatives written in Rust.
 - [Awesome Transpilers](https://github.com/milahu/awesome-transpilers) - Transpilers and source-to-source compilers.
+
+## FAQ
+
+Short answers grounded in the entries above; follow the links there for the full evidence.
+
+**Should I rewrite my service in Rust?**
+Wholesale rewrites are the exception, not the rule. The pattern this list keeps rewarding is incremental migration: Cloudflare ran Rust modules inside the old proxy through an adapter layer before cutover, Vercel wrapped the Go binary in a Rust shim rather than porting everything, and Calif's guide replaces only vulnerable C++ components, one binding at a time. Full rewrites appear when the incumbent is judged unfixable (Polymarket) or when a cheap, exact behavioral oracle exists (Anthropic replayed production traffic to a 99.6% match).
+
+**Does migrating to Rust actually reduce vulnerabilities?**
+Where it is measured, yes: Android memory-safety vulnerabilities fell below 20% of the total as Rust share grew, with roughly 1000x lower vulnerability density in Rust code than in C and C++. The caveat is translation quality: C2Rust-style output keeps large residual unsafe blocks, so translated code is not automatically safe — both Google analysis above and the beri.net critique of Canonical's funded PhD make that point.
+
+**Can AI agents do the rewrite?**
+They can write the code; verification is the bottleneck. Anthropic passed roughly 98% of its integration tests while initially matching only about a quarter of production inputs, and shadow-traffic replay closed the gap. The entries that succeed share one trait: an executable oracle (Ladybird's 52,898 test262 plus 12,461 native tests, pgrust's full PostgreSQL regression suite, WhatsApp's differential fuzzing) plus candid regression tracking.
+
+**What does a rewrite cost?**
+Published figures span orders of magnitude: Bun merged its Zig-to-Rust rewrite in about 11 days, GitHub's Copilot runtime port took 128 pull requests and roughly a $120K token bill, and Google's Zircon kernel effort ran to about 800K lines of safe Rust. Budget for the verification loop, not just the translation.
+
+**How do I prove the rewrite behaves identically?**
+The recurring toolbox: upstream test-suite parity (Grit, uutils), differential fuzzing (WhatsApp), shadow traffic with replayed outputs (Anthropic, Polymarket Nex), conversion torture testing (bcachefs), and byte-for-byte output checks (Ladybird, libgav1).
 
 ## Footnotes
 
