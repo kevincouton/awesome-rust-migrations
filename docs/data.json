@@ -1,0 +1,1372 @@
+{
+ "generated": "2026-12-18",
+ "count": 136,
+ "entries": [
+  {
+   "name": "Scaling Memory Safety: AI-Assisted Rewrites of C/C++ Dependencies to Rust",
+   "url": "https://bughunters.google.com/blog/scaling-memory-safety",
+   "desc": "Google's pilot using Gemini to rewrite C/C++ dependencies such as giflib into Rust, with the process, verification, and lessons from scaling AI-assisted translation.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Gemini 4 Argon: our next era of frontier intelligence",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+   "desc": "Google's September 2026 announcement scaling the giflib pilot to company-wide migration: Argon agents port C/C++ codebases to Rust from tens of thousands of lines in re2 and libgav1 up to 800K+ lines for the Fuchsia Zircon kernel, under automated and manual auditing and emulation testing; for libgav1, agents replaced 32K lines of hand-written SIMD with auto-vectorizing safe Rust, 2.7x faster than the previous Rust port with identical video output.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks",
+    "audit",
+    "byte-exact"
+   ]
+  },
+  {
+   "name": "Rust in Android: move fast and fix things",
+   "url": "https://blog.google/security/rust-in-android-move-fast-fix-things/",
+   "desc": "2025 update: Android memory-safety vulnerabilities fell below 20% of the total for the first time, with Rust code showing roughly 1000x lower memory-safety vulnerability density than C and C++ code.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Eliminating memory safety vulnerabilities at the source",
+   "url": "https://security.googleblog.com/2024/09/eliminating-memory-safety-vulnerabilities-Android.html",
+   "desc": "Google Security Blog analysis of why new safe code beats rewriting old code, and how Android's strategy turns off the tap of new memory-unsafe code.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Chromium: Memory safety",
+   "url": "https://www.chromium.org/Home/chromium-security/memory-safety/",
+   "desc": "The Chromium project's canonical page: roughly 70% of serious security bugs are memory safety issues, and the plan to address them, including Rust.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "The Case for Memory Safe Roadmaps",
+   "url": "https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps",
+   "desc": "Joint guidance from CISA, NSA, FBI, and international partners urging every technology manufacturer to publish a memory-safe roadmap and describe how memory-unsafe dependencies will be eliminated.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Software Memory Safety Is Cybersecurity",
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+   "desc": "CISA advisory AA23-352A on memory safety as a national cybersecurity concern, with language-by-language migration recommendations.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development",
+   "url": "https://www.cisa.gov/resources-tools/resources/memory-safe-languages-reducing-vulnerabilities-modern-software-development",
+   "desc": "Joint NSA and CISA Cybersecurity Information Sheet (2024) on adopting memory-safe languages, expanding on NSA's original Software Memory Safety guidance and the White House ONCD \"Back to the Building Blocks\" report.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Prossimo: Memory Safety",
+   "url": "https://www.memorysafety.org/",
+   "desc": "Internet Security Research Group initiative funding memory-safe rewrites and foundations, including `rav1d`, `rustls`, `zlib-rs`, and Rust support in the Linux kernel.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Sovereign Tech Agency Resilience Program, with Tweedegolf",
+   "url": "https://tweedegolf.nl/en/blog/243/supporting-foss-projects-to-transition-to-memory-safe-tech/",
+   "desc": "A multi-year funded program contracting the sudo-rs/zlib-rs team to assess, plan, and execute C/C++-to-Rust transitions for critical FOSS projects free of charge, with maintainers staying in the lead.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rust Is Tier-1 Language at Microsoft",
+   "url": "https://rustfoundation.org/media/guest-post-rust-is-tier-1-language-at-microsoft/",
+   "desc": "Rust Foundation guest post by Microsoft's Rust tooling lead: Rust now sits alongside C++, C#, and TypeScript as a Tier-1 internal language at Microsoft, backed by `rustc_codegen_utc`, an MSVC-native code-generation backend already building 100+ internal projects and enabling deep Rust/C++ interop.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rust in the Linux kernel, by the numbers",
+   "url": "https://rust-trends.com/linux-rust/",
+   "desc": "Living dataset counting Rust lines of code, share of `unsafe`, and calls into C for every kernel release from v6.1 through v7.4-rc2, tracking the migration's actual footprint in the kernel tree.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Introducing CUDA Rust: Two Tracks for Writing GPU Kernels",
+   "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
+   "desc": "NVIDIA's September 2026 announcement of native Rust GPU kernels compiled to PTX (cuda-oxide for SIMT, cutile-rs for tiles), where aliasing and out-of-bounds errors fail at compile time; the Nova Linux driver is already written in Rust.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "systemd \u2764\ufe0f Rust",
+   "url": "https://amutable.com/blog/systemd-loves-rust",
+   "desc": "Maintainers Christian Brauner and Lennart Poettering announce merged support for Rust in systemd: leaf binaries first (no-std Rust, fallible allocations, uniform meson build) while the shared library stays C, explicitly aiming at Rust in core components once first-class shared-library support lands.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "DARPA TRACTOR",
+   "url": "https://www.darpa.mil/research/programs/translating-all-c-to-rust",
+   "desc": "DARPA program to automate translation of legacy C code to Rust using software analysis and machine learning.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "TRACTOR Benchmarks",
+   "url": "https://www.ll.mit.edu/r-d/projects/translating-all-c-rust-tractor-benchmarks",
+   "desc": "MIT Lincoln Laboratory benchmarks and evaluation work for DARPA's C-to-Rust translation program.",
+   "section": "The Evidence",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Anthropic Messages API Python-to-Rust rewrite",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "desc": "Claude-assisted port of the production Messages API, using the evolving Python service as a behavioral oracle, privacy-preserving diff checkpoints and fingerprints, replayed model outputs, and human-reviewed shadow-traffic repair loops; Anthropic reports about 70% less CPU per request and about 20% lower median time to first token for Claude Code, without downtime or a feature freeze.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "arXiv/NIST LaTeXML Perl-to-Rust port",
+   "url": "https://arxiv.org/abs/2605.16562",
+   "desc": "Ongoing reimplementation with approaching 100K agent-added lines on top of roughly 50K handwritten Rust lines, all core tests passing and engineering parity on the first few hundred arXiv articles; early matched-input benchmarks report 10-30x speedups, while production remains on Perl pending confidence in a switchover.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests",
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Bun Zig-to-Rust rewrite",
+   "url": "https://github.com/oven-sh/bun/pull/30412",
+   "desc": "Bun merged \"Rewrite Bun in Rust\" on May 14, 2026 from the `claude/phase-a-port` branch, adding a Rust workspace across thousands of files; Bun canary builds are released from every `main` commit via `bun upgrade --canary`.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "GitHub Copilot agent runtime TypeScript-to-Rust rewrite",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/",
+   "desc": "Copilot agents ported the runtime to 832,378 lines of production Rust across 128 pull requests, retaining 174,675 lines of TypeScript end-to-end tests plus cross-language SDK suites; incremental releases, candid regression analysis, and an approximately $120K token bill document both validation and cost.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "Advancing science and engineering with Antigravity /teamwork",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "desc": "Google Research's November 2026 account of the dependency-scheduled agent rewrite pattern, where each module lands only after its dependencies compile and every leaf links against the original, unmodified test suite: the remaining Zircon C++ became about 800K lines of safe Rust passing all kernel unit tests and booting on arm64, and libgav1's roughly 170K-line Rust port reached 100% bit-exact conformance and, after profiling-driven optimization, runs 20-30% faster than the C++ and hand-optimized assembly on both x86_64 and ARM.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "tests",
+    "benchmarks",
+    "byte-exact"
+   ]
+  },
+  {
+   "name": "Grit",
+   "url": "https://github.com/gitbutlerapp/grit",
+   "desc": "GitButler's AI-authored Git reimplementation in Rust, targeting close behavior compatibility with upstream Git by porting and running the Git test suite against `grit-git`.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "HEY mail server Ruby-to-Rust rewrite",
+   "url": "https://www.youtube.com/watch?v=vDjW_dRyKXY",
+   "desc": "DHH's Rails World 2026 opening keynote: 37signals has gone pencils-down on hand-written code and is rebuilding HEY as six native apps on an agent-written Rust mail-server core, claiming roughly 99% less CPU and 95% less memory than the Ruby service and a fleet cut from 100+ hosts to about 10 \u2014 keynote figures, with no published benchmark yet.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Ladybird's Rust adoption",
+   "url": "https://ladybird.org/posts/adopting-rust/",
+   "desc": "Browser project adopting Rust after dropping a Swift experiment over C++ interop and cross-platform tooling; starting with LibJS's lexer, parser, AST, and bytecode generator, human-steered Claude Code and Codex translated about 25,000 lines of Rust in two weeks with byte-for-byte identical output and zero regressions across 52,898 `test262` and 12,461 Ladybird tests.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests",
+    "byte-exact"
+   ]
+  },
+  {
+   "name": "Microsoft \u2014 Cheap code, precious trust",
+   "url": "https://commandline.microsoft.com/agentic-software-engineering-large-scale-code-migration-language-modernization-spec-driven-development/",
+   "desc": "Microsoft's October 2026 account of agent-driven C/C++-to-Rust modernization: feature-by-feature migration, differential and held-out tests, and formal specifications checked with Verus.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "tests",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "pacquet",
+   "url": "https://github.com/pnpm/pacquet",
+   "desc": "Official pnpm rewrite in Rust, matching pnpm behavior, flags, defaults, error codes, file formats, and directory layout; shipped as [pnpm 12](https://pnpm.io/blog/releases/12.0), stable since August 2026 with the documentation defaulting to it and project benchmarks showing warm repeat installs down from 472 ms to 15 ms.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "pgrust",
+   "url": "https://pgrust.com/",
+   "desc": "PostgreSQL rewrite in Rust using AI-assisted engineering, with PostgreSQL behavior and compatibility tests as the bar.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "OpenAI Habitat Python-to-Rust rewrite",
+   "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one/",
+   "desc": "OpenAI rewrote its Habitat storage service from Python to Rust in Q2 2026 with two engineers plus Codex and GPT-5.5; the Rust service now handles 95% of production requests (over 20M requests per second at the Python version's peak), with 6x CPU and 15x memory efficiency.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "tsz",
+   "url": "https://github.com/tsz-org/tsz",
+   "desc": "AI-assisted Rust implementation of a TypeScript checker targeting drop-in `tsc` compatibility, with conformance progress reported against the official TypeScript test suite.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "OpenCode Browse Node-to-Rust rewrite",
+   "url": "https://thenewstack.io/opencode-browse-rust-rewrite/",
+   "desc": "OpenCode's browser-automation relay rewritten from Node and Playwright to Rust for $60 in model credits: a 4.3 MB binary versus 53-64 MB, per-connector memory down about 97% (190 MB to 5.6 MB), validated with two rounds of regression testing across roughly ten agents, at the cost of owning browser-compatibility maintenance.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests",
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Shopify Storefront Renderer Ruby-to-Rust rewrite",
+   "url": "https://shopify.engineering/rust",
+   "desc": "Shopify rebuilt its Liquid storefront renderer behind an agent fleet in twelve weeks using a \"closed-loop software factory\": 34,000+ ratcheting JSON parity specs mined from Ruby tests and differential shadowing, byte-identical HTML parity, and 50M+ mirrored requests before a Strangler-Fig cutover serving 80B requests on Black Friday at half the CPU and memory, 48% lower median response time, and up to 3x faster storefront loads.",
+   "section": "AI-Assisted Rewrites",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests",
+    "benchmarks",
+    "fuzzing/differential",
+    "byte-exact"
+   ]
+  },
+  {
+   "name": "libbzip2-rs",
+   "url": "https://github.com/trifectatechfoundation/libbzip2-rs",
+   "desc": "Drop-in compatible Rust implementation of bzip2 created with C2Rust and later used by the `bzip2` crate.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "libyaml-safer",
+   "url": "https://github.com/simonask/libyaml-safer",
+   "desc": "Fully safe Rust fork of `unsafe-libyaml`, originally translated from libyaml with C2Rust.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "rav1d",
+   "url": "https://github.com/memorysafety/rav1d",
+   "desc": "Fully safe Rust port of the `dav1d` AV1 decoder, created with C2Rust and then refactored toward safer, more idiomatic Rust.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "rexpat",
+   "url": "https://github.com/immunant/rexpat",
+   "desc": "Rust port of Expat used as a C2Rust case study.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "sapp-kms",
+   "url": "https://docs.rs/sapp-kms/latest/sapp_kms/",
+   "desc": "C2Rust-derived port of sokol's KMS backend, cleaned up but still unsafe.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "spiro.rlib",
+   "url": "https://github.com/MFEK/spiro.rlib",
+   "desc": "Fully safe C2Rust-derived port of the `spiro` spline interpolation library.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "tsuki",
+   "url": "https://github.com/ultimaweapon/tsuki",
+   "desc": "Fully safe C2Rust-derived port of the Lua interpreter.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "unsafe-libyaml",
+   "url": "https://github.com/dtolnay/unsafe-libyaml",
+   "desc": "Mostly direct C2Rust-derived port of libyaml, kept fully unsafe with minor cleanup.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "zlib-rs",
+   "url": "https://github.com/trifectatechfoundation/zlib-rs",
+   "desc": "Rust implementation of zlib exposed as both a C dynamic library and a Rust crate.",
+   "section": "Automated Translation and C2Rust Case Studies",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Cloudflare FL2 front line",
+   "url": "https://blog.cloudflare.com/20-percent-internet-upgrade/",
+   "desc": "Cloudflare rebuilt the 15-year-old Front Line proxy in front of roughly 20% of the internet from NGINX/OpenResty and Lua (FL1) into Rust (FL2), using an adapter layer to run Rust modules inside the old system first and the Flamingo automated test framework to prove parity during the cutover.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "Android Binder C driver removal",
+   "url": "https://lwn.net/Articles/1102982/",
+   "desc": "The C implementation of Android's Binder IPC driver was deleted from the kernel, announced at Kangrejos 2026 after five years replacing it with Alice Ryhl's Rust implementation; Greg Kroah-Hartman notes slow vendor kernel updates mean the field verdict will take months or years.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "Proton mobile apps Rust core",
+   "url": "https://proton.me/blog/new-mail-apps",
+   "desc": "Proton rewrote the mobile tech stack of Proton Mail v7 around a shared Rust core, so Android and iOS now share roughly 80% of their code; ProtonPass and ProtonAuthenticator are also built on common Rust cores published on GitHub.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "bcachefs C-to-Rust conversion",
+   "url": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
+   "desc": "Kent Overstreet's copy-on-write Linux filesystem completed its conversion from C in the 1.40 release: no C remains beyond vendored kernel shims, with follow-up refactoring from C continuation-passing style to Rust async and major unsafety removal; conversion torture testing shook out many bugs, none of them live memory-safety bugs, and Kent's AI translation agent documented subtle behavior-preserving pitfalls like [dropped branch hints](https://poc.bcachefs.org/blog/what-unlikely-said.html) that passing tests did not catch.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "tests",
+    "benchmarks",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "Discord Read States Go-to-Rust rewrite",
+   "url": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
+   "desc": "Discord's writeup of rewriting the Read States service from Go to Rust after garbage-collector spikes caused latency problems; the canonical account of what problems Rust actually solves and what it costs in ecosystem maturity.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Discord Phoenix client rewrite",
+   "url": "https://www.windowscentral.com/microsoft/microsoft-teams/discord-is-ditching-electron-and-the-result-is-a-faster-app-that-uses-less-ram",
+   "desc": "Discord's CTO confirmed the desktop client is being rebuilt in Rust on Zed's GPUI framework, replacing Electron, with mobile following off React Native onto native UI plus a shared Rust core; an early Windows build idles at 290 MB of RAM (two accounts signed in) against the Electron client's typical 1-4 GB.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Shipping JPEG XL in Chrome",
+   "url": "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
+   "desc": "Chrome 155 ships JPEG XL decoding via `jxl-rs`, a safety-first Rust reimplementation replacing the roughly 100,000-line multithreaded C++ reference decoder; Mozilla made a Rust decoder its condition for Firefox adoption, so every major engine gets the memory-safe path.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Rust for CPython (Python Language Summit 2026)",
+   "url": "https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/",
+   "desc": "Official status update on bringing Rust into the CPython interpreter itself: incremental integration targeting Python 3.16, the build system already compiling CPython with Rust across platforms in CI, a ~60-contributor team led by core developers, and open discussion of sanitizer compatibility and acceptance criteria.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks",
+    "audit"
+   ]
+  },
+  {
+   "name": "Three years migrating latency-sensitive services to Rust",
+   "url": "https://www.reddit.com/r/rust/comments/1wuask9/three_years_migrating_latencysensitive_services/",
+   "desc": "Stephen Blum's writeup of a three-year migration of latency-sensitive services from Python, Go, JVM, and C, measured against fifteen dashboard panels that predated the migration: replacing an nginx balancer with Pingora took average balancer time from 600ms to 101ms on identical hardware and traffic, hottest-path publish latency fell from ~350\u00b5s to ~50\u00b5s, and a candid post-mortem covers a Tokio failure where unbounded task-per-request spawns grew a 100 MiB pod to 3.7 GiB until backpressure at the ingest edge fixed it.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks",
+    "byte-exact"
+   ]
+  },
+  {
+   "name": "gRPC Rust",
+   "url": "https://grpc.io/blog/grpc-welcomes-tonic/",
+   "desc": "Tonic officially moved into the gRPC project under the CNCF, with Google building a new production-grade `grpc-rust` implementation alongside it.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "InfluxDB Rust monolith",
+   "url": "https://www.influxdata.com/blog/rust-monolith-migration-influxdb/",
+   "desc": "InfluxData rewrote core account and resource management APIs from Go microservices into a single Rust monolith, using the strangler pattern for a zero-downtime migration.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Grab's Counter Service",
+   "url": "https://engineering.grab.com/counter-service-how-we-rewrote-it-in-rust",
+   "desc": "Grab deliberately rewrote a Go service in idiomatic Rust rather than translating it line by line, migrating traffic incrementally.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "rustls",
+   "url": "https://github.com/rustls/rustls",
+   "desc": "Memory-safe TLS library in Rust, Prossimo-funded and available as an officially supported TLS backend in curl, giving the incumbent C TLS ecosystem a production Rust alternative.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Rustwright",
+   "url": "https://github.com/Skyvern-AI/rustwright",
+   "desc": "Alpha Rust reimplementation of Playwright's browser-control engine under Playwright-shaped Python and Node APIs; reports 515 shared parity cases and 1,046 Docker-gate tests, plus local diagnostic speed and client-memory gains, while explicitly saying full behavioral parity is not yet proven.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests",
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Turso",
+   "url": "https://github.com/tursodatabase/turso",
+   "desc": "Rust rewrite of SQLite evolving into a pluggable database core; its new [PostgreSQL frontend](https://turso.tech/blog/a-new-modern-version-of-postgres-in-rust) compiles PostgreSQL syntax and types to Turso bytecode, targets common-application compatibility rather than 100% PostgreSQL parity, and documents simulation, oracle, fuzz, and formal-method testing.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "WhatsApp wamedia rewrite",
+   "url": "https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/",
+   "desc": "Meta's writeup of rewriting WhatsApp's media validation library from 160,000 lines of C++ to 90,000 lines of Rust, validated with differential fuzzing and a parallel rollout with rollback, with performance and memory improvements.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "libsignal",
+   "url": "https://github.com/signalapp/libsignal",
+   "desc": "Signal's Rust cryptography and protocol library, migrated from libsignal-protocol-c and shipped to billions of devices behind FFI bridges to Swift, Java, and TypeScript.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "OpenAI Codex CLI TypeScript-to-Rust rewrite",
+   "url": "https://github.com/openai/codex/discussions/1174",
+   "desc": "OpenAI's announcement and tracking thread for taking the Codex CLI native: zero-dependency single-binary installs, native sandbox bindings (Seatbelt on macOS, Landlock on Linux), no garbage-collection pauses in long agent sessions, and an MCP-capable wire protocol; the TypeScript version was kept on bugfixes until the Rust build reached parity, and the repository is now almost entirely Rust.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests"
+   ]
+  },
+  {
+   "name": "Ubuntu 26.04 LTS memory-safe defaults",
+   "url": "https://canonical.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon",
+   "desc": "First Ubuntu LTS shipping Rust reimplementations as defaults: uutils coreutils (full replacement, including the last GNU holdouts cp, mv, and rm), sudo-rs as the default privilege tool, and new kernel drivers and subsystems in Rust; the coreutils cutover was gated on two commissioned Zellic audit rounds that raised 113 issues, 44 of them assigned CVEs.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks",
+    "audit"
+   ]
+  },
+  {
+   "name": "Polymarket Nex exchange rewrite",
+   "url": "https://crypto.news/polymarket-nex-sandbox-trading-capacity/",
+   "desc": "Polymarket rebuilt its central limit order book from scratch in Rust after judging the old engine unfixable in August 2026; Nex ran in shadow mode mirroring every production order to verify matching accuracy, reporting pre-cutover internal p99 order placement of 3.76 ms versus 1.55 s and 100K commands per second sustained against the incumbent's 10K (company figures, explicitly not end-to-end) across 450 stress-testing market makers, and [cut over to production](https://lo.tech/news/polymarket-nex-engine-bitcoin-spreads) on December 14, 2026 \u2014 independent post-launch measurements showed 5-minute Bitcoin spreads narrowing from 1.53c to 1.01c, near-mid depth tripling ($1,033 to $3,096), and order-book updates rising from ~470/s to ~1,360/s on flat order volume.",
+   "section": "Production Adoptions at Scale",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "benchmarks",
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "ty",
+   "url": "https://github.com/astral-sh/ty",
+   "desc": "Astral's Python type checker and language server in Rust, an alternative to mypy and pyright that shipped [1.0](https://astral.sh/blog/ty-1.0) in December 2026; deployed as OpenAI's default type checker with a median 24x speedup and 73% lower peak memory, fastest on 16 of 18 ecosystem projects, and down to 14 false positives and 13 false negatives on Python's typing conformance suite (from 224 and 405 at beta).",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "shipped",
+   "evidence": [
+    "tests",
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "uv",
+   "url": "https://github.com/astral-sh/uv",
+   "desc": "Rust Python package and project manager designed as a fast replacement for tools such as `pip`, `pip-tools`, `pipx`, `poetry`, and `virtualenv`.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Ruff",
+   "url": "https://github.com/astral-sh/ruff",
+   "desc": "Rust Python linter and formatter that replaces or consolidates tools such as Flake8, isort, and Black.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Pyrefly",
+   "url": "https://pyrefly.org",
+   "desc": "Meta's Rust rewrite of its OCaml-based Pyre type checker, built on a custom incremental computation engine and validated on Instagram's codebase before its 1.0 release in 2026.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "shipped",
+   "evidence": []
+  },
+  {
+   "name": "pixi",
+   "url": "https://github.com/prefix-dev/pixi",
+   "desc": "Prefix.dev's Rust package manager for the conda ecosystem, built on the rattler crates \u2014 a full Rust reimplementation of conda metadata, SAT solving, downloading, and installing that has since moved into the conda organization itself.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "tar-codec",
+   "url": "https://astral.sh/blog/tar-codec",
+   "desc": "Astral's from-scratch Rust tar encoder/decoder that replaced uv's previous tar library from 0.13, roughly 2x faster and written against the parser-differential and TARmageddon (CVE-2025-62518) lessons so uv and pip see the same files.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Python",
+   "status": "tracked",
+   "evidence": [
+    "benchmarks",
+    "fuzzing/differential",
+    "audit"
+   ]
+  },
+  {
+   "name": "Astro 7",
+   "url": "https://astro.build/blog/astro-7/",
+   "desc": "Astro rewrote its `.astro` compiler in Rust, made its Rust-powered Markdown and MDX pipeline the default, and reports 15-61% faster builds across benchmark sites.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Biome",
+   "url": "https://biomejs.dev/",
+   "desc": "Rust web toolchain for formatting, linting, and code analysis, positioned as a faster alternative to common JavaScript tooling.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Deno 2.0",
+   "url": "https://deno.com/blog/v2.0",
+   "desc": "Rust-based JavaScript and TypeScript runtime with Node.js and npm compatibility, plus built-in formatter, linter, test runner, and task runner.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Lightning CSS",
+   "url": "https://github.com/parcel-bundler/lightningcss",
+   "desc": "Rust CSS parser, transformer, bundler, and minifier used by Parcel and other tools.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Next.js Compiler",
+   "url": "https://nextjs.org/docs/architecture/nextjs-compiler",
+   "desc": "Rust/SWC-based compiler that replaces Babel for individual files and Terser for minification in Next.js.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Oxc",
+   "url": "https://oxc.rs/",
+   "desc": "Rust JavaScript tooling stack covering parser, linter (`oxlint`), formatter, transformer, resolver, and minifier.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rolldown",
+   "url": "https://rolldown.rs/",
+   "desc": "Rust Rollup-compatible bundler that shipped as Vite's single unified bundler in [Vite 8](https://vite.dev/blog/announcing-vite8), replacing its previous esbuild/Rollup split with 10-30x faster production builds while preserving Rollup plugin compatibility.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "shipped",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Rspack",
+   "url": "https://rspack.rs/blog/announcing-1-0",
+   "desc": "Rust Webpack-compatible bundler designed for progressive migration from Webpack.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "SWC",
+   "url": "https://swc.rs",
+   "desc": "Rust platform for JavaScript and TypeScript compilation that replaces Babel; the base layer under the Next.js Compiler and many other tools.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Tailwind CSS v4",
+   "url": "https://tailwindcss.com/blog/tailwindcss-v4",
+   "desc": "New high-performance Tailwind engine using Rust-powered pieces and Lightning CSS, with substantially faster full and incremental builds.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Turbopack",
+   "url": "https://nextjs.org/blog/next-13",
+   "desc": "Vercel's Rust-based successor to Webpack, introduced through Next.js.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "tsrs",
+   "url": "https://blog.cloudflare.com/typescript-rust-port/",
+   "desc": "Cloudflare, VoidZero, and Owner.com's agent-written Rust port of the TypeScript 7 compiler, incubated in Oxc: up to 8x faster type-checking than TypeScript 7.0 with about 70% less memory at equal checker workers, tracking the Go implementation as the spec, with optimizations already upstreamed into the TypeScript 7.1 beta.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "JavaScript and TypeScript",
+   "status": "beta",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Porting the YJIT Ruby Compiler to Rust",
+   "url": "https://shopify.engineering/porting-yjit-ruby-compiler-to-rust",
+   "desc": "Shopify ported Ruby's YJIT JIT compiler from C to Rust, shipping as the default in Ruby 3.2; the write-up covers fighting the borrow checker over cyclic compiler data structures and why Rust still won on development velocity and safety.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Ruby",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Mago",
+   "url": "https://github.com/carthage-software/mago",
+   "desc": "Unified Rust PHP toolchain combining formatting, linting, static analysis, and architectural boundary checks to replace PHP-CS-Fixer, PHPStan, Psalm, and Deptrac; tracked against real codebases in continuous [PHP Toolchain Benchmarks](https://github.com/carthage-software/php-toolchain-benchmarks), reporting roughly 3.5x lower static-analysis memory than Psalm while deliberately trading higher memory via per-thread arena allocators for lint and format speed.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "PHP",
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Laravel Rust",
+   "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+   "desc": "Laravel's own beta port of the full-stack PHP framework to idiomatic Rust (Axum/Tokio, compile-time checked routes, validation, and queries), claiming near feature parity with Laravel PHP and 18x faster runs with lower CPU and memory in internal Laravel Cloud benchmarks.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "PHP",
+   "status": "beta",
+   "evidence": [
+    "tests",
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "mise",
+   "url": "https://mise.jdx.dev",
+   "desc": "Polyglot tool version manager and task runner in Rust (formerly rtx), a drop-in replacement for asdf, nvm, pyenv, rbenv, and direnv, with native backends steadily replacing asdf's shell-script plugins.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Cross-Ecosystem",
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "proto",
+   "url": "https://github.com/moonrepo/proto",
+   "desc": "Moonrepo's Rust-based multi-language toolchain manager, using WebAssembly plugins instead of shell scripts to version Node.js, Bun, Deno, Python, and other runtimes.",
+   "section": "Language Toolchains Rewritten in Rust",
+   "subsection": "Cross-Ecosystem",
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "C2Rust",
+   "url": "https://github.com/immunant/c2rust",
+   "desc": "C-to-Rust translator and refactoring toolkit for migrating C code to Rust.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Corrode",
+   "url": "https://github.com/jameysharp/corrode",
+   "desc": "Older C-to-Rust translator, useful historical context for deterministic translation.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Crustify",
+   "url": "https://arxiv.org/abs/2611.10394",
+   "desc": "Repository-level generation of safe Rust bindings for C, ordered by dependencies and checked with coverage-guided equivalence and undefined-behavior tests, sanitizers, and Miri; one developer covered 41.9% of libgit2's and 42.8% of FFmpeg's public APIs.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "tests",
+    "audit"
+   ]
+  },
+  {
+   "name": "ShiftCodex",
+   "url": "https://shiftcodex.com/",
+   "desc": "AI code migration platform built around translate, test, fix, and re-run loops.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "behave",
+   "url": "https://github.com/emirmrkaljevic/behave",
+   "desc": "Black-box CLI compatibility tester that generates replayable YAML cases from `--help` and man pages and diffs stdout, stderr, and exit codes between an original binary and a rewrite; tested against `uutils` (`coreutils`, `findutils`, `sed`, `procps`), uncovering [49 upstream bug reports and 41 merged fixes](https://github.com/emirmrkaljevic/behave/blob/main/docs/upstream-findings.md).",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "autocxx",
+   "url": "https://github.com/google/autocxx",
+   "desc": "Google's tool for calling C++ from Rust with a safe, generated binding layer, designed for incrementally introducing Rust into large C++ codebases such as Chromium.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "crubit",
+   "url": "https://github.com/google/crubit",
+   "desc": "Google's bidirectional C++ and Rust interoperability tooling.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "cxx",
+   "url": "https://github.com/dtolnay/cxx",
+   "desc": "Safe interop between Rust and C++ with a shared bridge definition and static analysis of the boundary.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "bindgen",
+   "url": "https://github.com/rust-lang/rust-bindgen",
+   "desc": "Generates Rust FFI bindings from C and C++ headers, the first tool most migrations touch.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "uniffi",
+   "url": "https://github.com/mozilla/uniffi-rs",
+   "desc": "Mozilla's toolkit for generating foreign-language bindings from Rust, used to ship Rust cores behind Kotlin, Swift, and Python APIs.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "corrosion",
+   "url": "https://github.com/corrosion-rs/corrosion",
+   "desc": "CMake integration for Cargo, for adding Rust targets to existing C and C++ builds.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rust/C++ Interop Initiative",
+   "url": "https://github.com/rustfoundation/interop-initiative",
+   "desc": "Rust Foundation initiative mapping and closing Rust/C++ interoperability gaps, the practical prerequisite for incremental C++ to Rust migration in large codebases.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "CO3: Toward the Optimal FFI",
+   "url": "https://mversic.github.io/co3/",
+   "desc": "Design exploration of a bidirectional Rust/C FFI model: pure-Rust declarations for imports and exports of functions, statics, methods, and opaque types, with ownership transfer across the boundary and static monomorphization or runtime tag dispatch where C has no generics.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "neon",
+   "url": "https://github.com/neon-bindings/neon",
+   "desc": "Safe Rust to Node.js bindings, the standard way to put a Rust core behind Electron desktop apps.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "wasm-bindgen",
+   "url": "https://github.com/wasm-bindgen/wasm-bindgen",
+   "desc": "Rust to WebAssembly bindings, used to ship shared Rust cores into web apps and browser extensions such as Proton Pass.",
+   "section": "Tools and Interop",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "C2RustXW",
+   "url": "https://arxiv.org/abs/2603.28686",
+   "desc": "C-to-Rust translation that combines program analysis, LLM translation, dependency-aware ordering, and execution-based validation.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "EvoC2Rust",
+   "url": "https://arxiv.org/abs/2508.04295",
+   "desc": "Skeleton-guided framework for project-level C-to-Rust translation.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rustine",
+   "url": "https://arxiv.org/abs/2511.20617",
+   "desc": "Repository-level C-to-Rust translation system targeting compilable, idiomatic, safer Rust with test-verified functional equivalence.",
+   "section": "Research",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "&inator",
+   "url": "https://arxiv.org/abs/2604.17261",
+   "desc": "Correct and precise C-to-Rust interface translation.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "SafeTrans",
+   "url": "https://arxiv.org/abs/2505.10708",
+   "desc": "LLM-assisted C-to-Rust transpilation with iterative repair.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Automatically Translating C to Rust (CACM, November 2026 cover story)",
+   "url": "https://cacm.acm.org/research/automatically-translating-c-to-rust/",
+   "desc": "KAIST survey of the refinement-pass approach to C2Rust output: static analyses that replace scalar pointers, locks, tagged unions, and output parameters with safe idiomatic Rust, the remaining unsafe-feature checklist, and a measured look at LLM split-translate-check-fix workflows.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "SACTOR",
+   "url": "https://arxiv.org/abs/2503.12511",
+   "desc": "LLM-driven multi-step C-to-Rust translation using static analysis.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "RustMap",
+   "url": "https://arxiv.org/abs/2503.17741",
+   "desc": "Project-scale C-to-Rust migration using program analysis, LLMs, dependency guidance, and test feedback.",
+   "section": "Research",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Re-Testing LLM-Based C-to-Rust Translations Against Their Original C",
+   "url": "https://arxiv.org/abs/2611.23839",
+   "desc": "Independent November 2026 evaluation of 34 translators, re-testing all 11 with runnable source and output: 160 defects, including 93 errors on ordinary inputs, while project-supplied checks accepted 86 defective translations.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "LLM4C2Rust",
+   "url": "https://arxiv.org/abs/2604.15485",
+   "desc": "Retrieval-augmented C/C++ to Rust transpilation framework focused on memory safety.",
+   "section": "Research",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Scylla",
+   "url": "https://arxiv.org/abs/2412.15042",
+   "desc": "Formalized translation of an applicative subset of C to safe Rust, targeting memory safety by construction rather than after-the-fact cleanup.",
+   "section": "Research",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "CNnotator",
+   "url": "https://arxiv.org/abs/2606.21822",
+   "desc": "LLM-guided synthesis of CN memory-safety annotations for C code, cutting the manual annotation effort needed to verify legacy C during migration.",
+   "section": "Research",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "MISRust",
+   "url": "https://arxiv.org/abs/2605.23490",
+   "desc": "Mapping of MISRA-C++ safety-critical coding guidelines to Rust, supporting qualification arguments for Rust in safety-critical migrations.",
+   "section": "Research",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Memory-Unsafe Code Is a Liability",
+   "url": "https://corrode.dev/blog/memory-safety/",
+   "desc": "Corrode's 2026 essay on why memory safety is the lowest-hanging fruit in software security and where Rust fits in migration plans.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "C++ to Rust Migration",
+   "url": "https://blog.jetbrains.com/rust/2026/07/27/cpp-to-rust-migration/",
+   "desc": "Luca Palmieri's guide to incremental C++ to Rust migration for large, active, customer-deployed systems.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Rewriting in Rust: Performance, Failures, 2026 Reality Check",
+   "url": "https://blog.jetbrains.com/rust/2026/08/10/rewriting-in-rust/",
+   "desc": "JetBrains survey of Rewrite It In Rust attempts, separating the projects where rewrites delivered measurable performance and safety wins from those that stalled or were abandoned.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "A Year of Rust in ClickHouse",
+   "url": "https://clickhouse.com/blog/rust",
+   "desc": "Alexey Milovidov's account of integrating Rust into the 1.5M-line C++ ClickHouse codebase without a rewrite: the BLAKE3 beachhead, skim and PRQL experiments, and replacing the C++ Delta Lake reader with delta-kernel-rs \u2014 including hermetic builds, vendoring, MSan-instrumented Rust, and fuzzers catching panics in Rust libraries.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "How to use Rust in ClickHouse: avoiding a full rewrite",
+   "url": "https://clickhouse.com/blog/alexey-p99-2025-rust-in-clickhouse",
+   "desc": "Annotated P99 CONF 2025 talk on why a large C++ codebase should adopt Rust incrementally: pick a rip-out-able component first, and expect 672 transitive dependencies, FFI ownership bugs, and sanitizer friction along the way.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "audit"
+   ]
+  },
+  {
+   "name": "Porting C to Rust for a Fast and Safe AV1 Media Decoder",
+   "url": "https://www.memorysafety.org/blog/porting-c-to-rust-for-av1/",
+   "desc": "Prossimo write-up on the goals and approach behind `rav1d`.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Making the rav1d Video Decoder 1% Faster",
+   "url": "https://ohadravid.github.io/posts/2025-05-rav1d-faster/",
+   "desc": "Performance case study on a C2Rust-derived port.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "Translating bzip2 with C2Rust",
+   "url": "https://trifectatech.org/blog/translating-bzip2-with-c2rust/",
+   "desc": "Trifecta Tech Foundation write-up on translating bzip2 with C2Rust.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rust Is Eating JavaScript",
+   "url": "https://leerob.com/rust",
+   "desc": "Lee Robinson's evolving survey of Rust replacing JavaScript tooling, updated in 2026 with Turbopack, Rolldown, Oxc, Biome, Rspack, Tailwind CSS v4, Deno, uv, and Ruff.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Using GPT-4 to Assist in C to Rust Translation",
+   "url": "https://www.galois.com/articles/using-gpt-4-to-assist-in-c-to-rust-translation",
+   "desc": "Galois experiment using GPT-4 for behavior-preserving refactoring in C2Rust output.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Function Argument Nullability Using an LLM",
+   "url": "https://www.galois.com/articles/function-argument-nullability-using-an-llm",
+   "desc": "Galois article on augmenting C2Rust migration analysis with an LLM.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Canonical Funded a PhD to Translate C to Rust. Ask Why.",
+   "url": "https://www.beri.net/article/ai-c-to-rust-translation-residual-unsafe-code-canonical-phd",
+   "desc": "Critical analysis of what AI C-to-Rust translation leaves behind, the residual-unsafe-code problem, and how Google's data argues for writing new safe code rather than translating the old corpus.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Ghosts in the Silicon: Fixing Memory Safety and Surviving Hardware Decay",
+   "url": "https://josephhall.org/blog/wallach-mem-safety-sw-independence/",
+   "desc": "Discussion with computer scientist Dan Wallach covering DARPA TRACTOR, the correctness-safety-idiomaticity trilemma of automated translation, and why manual rewrites cannot scale to the legacy C corpus.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "How Turborepo is porting from Go to Rust",
+   "url": "https://vercel.com/blog/how-turborepo-is-porting-from-go-to-rust",
+   "desc": "Vercel's account of incrementally porting Turborepo from Go to Rust instead of a full rewrite: the Rust shim wrapping Go compiled as a C static library, JSON-over-FFI to shrink the interop surface, and the musl static-linking pitfalls that forced a two-binary design.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "How Signal and WhatsApp deploy Rust to billions of Android and iOS devices",
+   "url": "https://kerkour.com/rust-ios-android-signal-whatsapp",
+   "desc": "Analysis of the two production architectures for shared Rust cores (whole-core vs targeted libraries), code-level walkthroughs of Signal's raw FFI bridge layers versus Proton's UniFFI, neon and Tauri for desktop, WebAssembly for browser extensions, and WhatsApp's differential-fuzzing, parallel-rollout migration playbook.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "shipped",
+   "evidence": [
+    "fuzzing/differential"
+   ]
+  },
+  {
+   "name": "Cloudflare is rewriting everything in Rust",
+   "url": "https://kerkour.com/rust-at-cloudflare",
+   "desc": "Reconstruction of Cloudflare's decade-long proxy-stack migration from C and NGINX modules through Pingora to FL2, mapping which services are already Rust, which are in flight, and what remains C.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": []
+  },
+  {
+   "name": "Rust in Peace: replacing vulnerable C++ components with Rust, one binding at a time",
+   "url": "https://calif.io/research/rust-in-peace",
+   "desc": "Calif's guide to incremental C++-to-Rust migration through memory-safe bindings: calling Rust from C++ via Crubit-generated bridges, a worked ICU4C example, where to draw the safety boundary, and the measured performance cost.",
+   "section": "Guides, Articles, and Talks",
+   "subsection": null,
+   "status": "in progress",
+   "evidence": [
+    "benchmarks"
+   ]
+  },
+  {
+   "name": "blessed.rs",
+   "url": "https://blessed.rs/crates",
+   "desc": "Community-curated guide to the crates most often reached for per task, organized by domain; the standard answer to \"which crate should I use\".",
+   "section": "Choosing Crates",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "stdx",
+   "url": "https://github.com/rust-stdx/stdx",
+   "desc": "Kerkour's extended-standard-library project: a curated, supply-chain-conscious set of crates designed to work from 2 KiB embedded targets up to large servers.",
+   "section": "Choosing Crates",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Lessons learned building stdx",
+   "url": "https://kerkour.com/lessons-learned-building-stdx",
+   "desc": "The design rationale behind stdx: why an extended standard library, heap-allocation discipline, and runtime-agnostic APIs.",
+   "section": "Choosing Crates",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Rust Cookbook",
+   "url": "https://rust-lang-nursery.github.io/rust-cookbook/",
+   "desc": "Practical recipes for common tasks using the best crate for each job, from the Rust Nursery.",
+   "section": "Choosing Crates",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Awesome Rust",
+   "url": "https://github.com/rust-unofficial/awesome-rust",
+   "desc": "Rust code and resources.",
+   "section": "Adjacent Lists",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Awesome AI Rust Rewrites",
+   "url": "https://github.com/malisper/awesome-ai-rust-rewrites",
+   "desc": "The AI-assisted-rewrite-focused ancestor of this list.",
+   "section": "Adjacent Lists",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Awesome Alternatives in Rust",
+   "url": "https://github.com/TaKO8Ki/awesome-alternatives-in-rust",
+   "desc": "Reimplementations and alternatives written in Rust.",
+   "section": "Adjacent Lists",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  },
+  {
+   "name": "Awesome Transpilers",
+   "url": "https://github.com/milahu/awesome-transpilers",
+   "desc": "Transpilers and source-to-source compilers.",
+   "section": "Adjacent Lists",
+   "subsection": null,
+   "status": "tracked",
+   "evidence": []
+  }
+ ]
+}
